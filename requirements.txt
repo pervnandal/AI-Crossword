@@ -1,0 +1,7 @@
+requests>=2.31.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+tenacity>=8.2.3
+
+# LLM SDK (we will wire this up in Phase 2 — keep whichever provider you plan to use)
+groq==1.7.0

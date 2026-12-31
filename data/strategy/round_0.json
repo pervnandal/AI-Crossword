@@ -1,0 +1,27 @@
+{
+  "version": 0,
+  "topic_targets": {
+    "sports": 3,
+    "entertainment": 2,
+    "current_affairs": 2,
+    "other": 1
+  },
+  "headline_clue_ratio": 0.5,
+  "topic_depth_guidance": {
+    "sports": "mixed",
+    "entertainment": "mixed",
+    "current_affairs": "mixed",
+    "other": "headline"
+  },
+  "clue_style_rules": [
+    "Anchor every clue to a specific event or detail from that day's news article.",
+    "Avoid generic dictionary definitions that anyone could guess without reading the news.",
+    "Keep clues concise (6 to 15 words), crisp, and enjoyable to solve.",
+    "Never include the answer word or any root variation of it inside the clue.",
+    "Prefer common, recognizable English words or well-known names (4 to 7 letters) so words intersect cleanly."
+  ],
+  "preferred_word_length_min": 4,
+  "preferred_word_length_max": 7,
+  "min_intersections_target": 8,
+  "notes_from_previous_rounds": []
+}

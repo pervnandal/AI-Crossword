@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "test-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#T#####C#",
+    "#R##DEMEO",
+    "#A##J##A#",
+    "#I##A##S#",
+    "#T#UNITED",
+    "#O##G#R#A",
+    "BRUNO#U#R",
+    "######S#T",
+    "######T#S"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "TRAITOR",
+      "clue": "BBC series where contestants betray each other for cash",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "CEASE",
+      "clue": "Brief pause marking holiday truce in Ukraine",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "DEMEO",
+      "clue": "Italian auto exec turned Gucci boss",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+        "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "DJANGO",
+      "clue": "Gypsy‑jazz guitarist celebrated in the article",
+      "topic": "entertainment",
+      "source": {
+        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "UNITED",
+      "clue": "Club lifted to 15th after win over Sunderland",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "TRUST",
+      "clue": "Charitable group that could inherit nature reserves if agency ends",
+      "topic": "other",
+      "source": {
+        "title": "Natural England and the need for protection",
+        "url": "https://www.theguardian.com/environment/2026/dec/30/natural-england-and-the-need-for-protection",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "DARTS",
+      "clue": "Game where Anderson hit eight 180s to stay alive",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BRUNO",
+      "clue": "Man United midfielder assisted Rashford in Sunderland victory",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+        "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "3D",
+          "guess": "TZOLIS"
+        },
+        {
+          "word": "4A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "6D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUST"
+        },
+        {
+          "word": "2D",
+          "guess": "PEACE"
+        },
+        {
+          "word": "7A",
+          "guess": "FERNS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TRAITOR"
+        },
+        {
+          "word": "3D",
+          "guess": "DJANGO"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUCE"
+        },
+        {
+          "word": "6D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "DEMEO"
+        },
+        {
+          "word": "6D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "4A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "1D",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUCE"
+        },
+        {
+          "word": "3D",
+          "guess": "DJANGO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}
