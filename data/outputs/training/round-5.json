@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-22",
+  "grid": [
+    "S#S#CAPRA",
+    "T#P#O####",
+    "O#U#ROYAL",
+    "K#R#E##R#",
+    "EISENKOT#",
+    "S###S##I#",
+    "####W##S#",
+    "XAVIER#T#",
+    "####T####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "STOKES",
+      "clue": "Cricket player who returned to Indian Premier League",
+      "topic": "sports",
+      "source": {
+        "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SPURS",
+      "clue": "Team whose coach refuses to play-act for penalties",
+      "topic": "sports",
+      "source": {
+        "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+        "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "CAPRA",
+      "clue": "Director of a classic Christmas film",
+      "topic": "entertainment",
+      "source": {
+        "title": "It is a Christmas classic – but in 2026, It’s a Wonderful Life is becoming an anxiety-inducing watch",
+        "url": "https://www.theguardian.com/film/2026/dec/23/christmas-classic-its-a-wonderful-life-an-anxiety-inducing-watch-in-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CORENSWET",
+      "clue": "Actor in a sports drama about an underdog",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
+        "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "ROYAL",
+      "clue": "Mail service under scrutiny for delivery delays",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "ARTIST",
+      "clue": "Profession of a dedicated performer",
+      "topic": "entertainment",
+      "source": {
+        "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+        "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "EISENKOT",
+      "clue": "UN official criticizes government over aid blockage",
+      "topic": "current_affairs",
+      "source": {
+        "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "XAVIER",
+      "clue": "Football player who died after medical emergency at team facility",
+      "topic": "sports",
+      "source": {
+        "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "STOKES"
+        },
+        {
+          "word": "2D",
+          "guess": "SPURS"
+        },
+        {
+          "word": "7A",
+          "guess": "MILES"
+        },
+        {
+          "word": "7A",
+          "guess": "MILES"
+        },
+        {
+          "word": "3A",
+          "guess": "CAPONE"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "CAPRA"
+        },
+        {
+          "word": "7A",
+          "guess": "MILES"
+        },
+        {
+          "word": "5D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "2D",
+          "guess": "SPURS"
+        },
+        {
+          "word": "6A",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "7A",
+          "guess": "MILES"
+        },
+        {
+          "word": "4A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "3D",
+          "guess": "CORENSWET"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "7A",
+          "guess": "MILES"
+        },
+        {
+          "word": "7A",
+          "guess": "MILES"
+        },
+        {
+          "word": "1D",
+          "guess": "DEZERBI"
+        },
+        {
+          "word": "2D",
+          "guess": "SPURS"
+        },
+        {
+          "word": "4A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "3A",
+          "guess": "COREN"
+        },
+        {
+          "word": "3D",
+          "guess": "CORENSWET"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

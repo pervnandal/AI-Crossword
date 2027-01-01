@@ -1,0 +1,260 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "########N",
+    "##TOBACCO",
+    "P#######S",
+    "L####M##T",
+    "A#N#VILLA",
+    "NYE##N##L",
+    "S#A##G##G",
+    "#GLASS##I",
+    "########C"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NOSTALGIC",
+      "clue": "Type of new year event",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "TOBACCO",
+      "clue": "Industry with regulatory parallels",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The food industry needs its own tobacco moment",
+        "url": "https://www.theguardian.com/business/2026/dec/31/the-food-industry-needs-its-own-tobacco-moment",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PLANS",
+      "clue": "Focus of 2,027 initiatives",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "MINGS",
+      "clue": "Aston Villa player sent off in a Premier League match",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "NEAL",
+      "clue": "Midfielder whose contract was terminated",
+      "topic": "sports",
+      "source": {
+        "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+        "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "VILLA",
+      "clue": "Football club that appealed a red card decision",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "NYE",
+      "clue": "Celebratory event on New Year’s Eve",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GLASS",
+      "clue": "Composer known for counting-based music",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PARTY"
+        },
+        {
+          "word": "6A",
+          "guess": "VILLA"
+        },
+        {
+          "word": "7A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "8A",
+          "guess": "GLASS"
+        },
+        {
+          "word": "1D",
+          "guess": "PARTY"
+        },
+        {
+          "word": "4D",
+          "guess": "MINGS"
+        },
+        {
+          "word": "5D",
+          "guess": "NEAL"
+        },
+        {
+          "word": "2A",
+          "guess": "FOOT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NYE"
+        },
+        {
+          "word": "8A",
+          "guess": "GLASS"
+        },
+        {
+          "word": "1D",
+          "guess": "NYE"
+        },
+        {
+          "word": "3D",
+          "guess": "CRISIS"
+        },
+        {
+          "word": "4D",
+          "guess": "TINGS"
+        },
+        {
+          "word": "5D",
+          "guess": "NEAL"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NEWYEARS"
+        },
+        {
+          "word": "2A",
+          "guess": "FOODIND"
+        },
+        {
+          "word": "1D",
+          "guess": "EVEVIL"
+        },
+        {
+          "word": "2A",
+          "guess": "FOOD"
+        },
+        {
+          "word": "4D",
+          "guess": "TINGS"
+        },
+        {
+          "word": "5D",
+          "guess": "NEAL"
+        },
+        {
+          "word": "6A",
+          "guess": "VILLA"
+        },
+        {
+          "word": "7A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "8A",
+          "guess": "GLASS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

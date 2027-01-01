@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(override=True)
 
 # Directory Paths
 BASE_DIR = Path(__file__).resolve().parent
@@ -56,6 +56,22 @@ TARGET_MAX_SOLVED = 6
 GUARDIAN_API_KEY = os.getenv("GUARDIAN_API_KEY", "test")
 
 # Groq LLM Configuration
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "ollama").strip().lower()
+
+# Ollama (local)
+OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").rstrip("/")
+OLLAMA_CREATOR_MODEL = os.getenv("OLLAMA_CREATOR_MODEL", "qwen3:8b")
+OLLAMA_PLAYER_MODEL = os.getenv("OLLAMA_PLAYER_MODEL", "qwen3:8b")
+OLLAMA_NUM_CTX = int(os.getenv("OLLAMA_NUM_CTX", "8192"))
+
+# Groq (cloud fallback)
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GROQ_CREATOR_MODEL = os.getenv("GROQ_CREATOR_MODEL", "openai/gpt-oss-120b")
 GROQ_PLAYER_MODEL = os.getenv("GROQ_PLAYER_MODEL", "openai/gpt-oss-20b")
+
+# Active models used by creator_agent.py, player_agent.py, and self_improver.py
+CREATOR_MODEL = OLLAMA_CREATOR_MODEL if LLM_PROVIDER == "ollama" else GROQ_CREATOR_MODEL
+PLAYER_MODEL = OLLAMA_PLAYER_MODEL if LLM_PROVIDER == "ollama" else GROQ_PLAYER_MODEL
+
+# Skip rate-limit sleeps when running locally
+API_CALL_PAUSE_SEC = 0.0 if LLM_PROVIDER == "ollama" else 2.0

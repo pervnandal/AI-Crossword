@@ -1,0 +1,32 @@
+{
+  "version": 4,
+  "topic_targets": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 2,
+    "other": 0
+  },
+  "headline_clue_ratio": 0.8,
+  "topic_depth_guidance": {
+    "sports": "deep_article",
+    "entertainment": "mixed",
+    "current_affairs": "mixed",
+    "other": "headline"
+  },
+  "clue_style_rules": [
+    "Home-topic clues must include verbatim headline phrases for unambiguous solving",
+    "Cross-topic clues require specific headline facts or article excerpts, not abstract concepts",
+    "Prohibit generic terms; all clues must reference named entities from headlines/articles",
+    "For mixed-depth clues, prioritize headline anchors over article context for outsider solvability",
+    "Allow 5-8 letter answers with 9-letter exceptions only for headline-based or article-specific terms"
+  ],
+  "preferred_word_length_min": 5,
+  "preferred_word_length_max": 8,
+  "min_intersections_target": 10,
+  "notes_from_previous_rounds": [
+    "Round 1: Prioritize headline-specific terminology for home-topic clues and ensure cross-topic clues use verbatim headline phrases to improve outsider solvability",
+    "Round 2: Home-topic clues must be explicitly tied to headline verbatim phrases, not abstract article concepts. Cross-topic clues require direct headline quotes to ensure solvability across personas.",
+    "Round 3: Balance headline/article clue dependencies: home topics need deep_article depth for accuracy, but outsiders require mixed-depth clues with clear article anchors to avoid total failure.",
+    "Round 4: Clues for home topics must lock onto headline verbatim phrases to prevent misses; cross-topic clues need explicit article anchors to avoid total outsider failure."
+  ]
+}

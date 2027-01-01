@@ -1,4 +1,4 @@
-from typing import Dict, List, Literal, Optional
+from typing import Dict, List, Literal
 from pydantic import BaseModel, Field
 
 TopicType = Literal["sports", "entertainment", "current_affairs", "other"]
@@ -66,9 +66,7 @@ class CreatorStrategy(BaseModel):
             "other": 1,
         }
     )
-    # Target share of clues solvable from headlines alone (vs. deep article details)
     headline_clue_ratio: float = Field(default=0.5, ge=0.0, le=1.0)
-    # Topic-specific clue depth preferences ("headline", "deep_article", or "mixed")
     topic_depth_guidance: Dict[TopicType, str] = Field(
         default_factory=lambda: {
             "sports": "mixed",
@@ -96,6 +94,9 @@ class RawCandidate(BaseModel):
     """Schema returned directly by the LLM for a single word candidate."""
 
     article_index: int
+    evidence_phrase: str = Field(
+        description="Short verbatim phrase from the headline (if headline) or excerpt (if deep_article) proving the answer."
+    )
     answer: str
     clue: str
     clue_depth: ClueDepthType
@@ -154,3 +155,63 @@ class PuzzleOutput(BaseModel):
     grid: List[str]
     words: List[PuzzleWord]
     plays: List[PersonaPlay] = Field(default_factory=list)
+
+
+# ---------- Phase 4: Self-Improvement & Logging Models ----------
+
+
+class StrategyUpdateProposal(BaseModel):
+    """Structured output returned by the Reflection/Critic LLM."""
+
+    diagnosis: str = Field(
+        description="Concise root-cause analysis of why each persona scored what they did."
+    )
+    changes_summary: List[str] = Field(
+        description="2 to 5 concrete bullet points describing exact strategy changes made for the next round."
+    )
+    topic_targets: Dict[TopicType, int] = Field(
+        description="Target word counts per topic for the next puzzle. Must sum to 8."
+    )
+    headline_clue_ratio: float = Field(
+        description="Target fraction (0.25 to 0.90) of clues solvable from headlines alone."
+    )
+    topic_depth_guidance: Dict[
+        TopicType, Literal["headline", "mixed", "deep_article"]
+    ] = Field(
+        description="Per-topic clue depth setting: 'headline', 'mixed', or 'deep_article'."
+    )
+    clue_style_rules: List[str] = Field(
+        description="Updated list of 5 to 7 crisp clue-writing rules for the Creator."
+    )
+    preferred_word_length_min: int = Field(
+        description="Minimum preferred answer length (3-5)."
+    )
+    preferred_word_length_max: int = Field(
+        description="Maximum preferred answer length (6-8)."
+    )
+    min_intersections_target: int = Field(
+        description="Target grid intersection count (6-12)."
+    )
+    new_lesson_note: str = Field(
+        description="One concise, actionable takeaway from this round to carry forward."
+    )
+
+
+class RoundLogEntry(BaseModel):
+    round_number: int
+    puzzle_id: str
+    news_date: str
+    scores: Dict[PersonaType, int]
+    gave_up: Dict[PersonaType, bool]
+    target_band: str = "5-6"
+    total_target_error: (
+        int  # Sum of distances outside [5, 6] across all 3 personas (0 = perfect)
+    )
+    diagnosis: str
+    changes_made: List[str]
+    strategy_before_version: int
+    strategy_after_version: int
+
+
+class ImprovementLog(BaseModel):
+    rounds: List[RoundLogEntry] = Field(default_factory=list)

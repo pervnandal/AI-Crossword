@@ -1,0 +1,228 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-18",
+  "grid": [
+    "CHERNOBYL",
+    "A#S###U##",
+    "N#P###J##",
+    "C#N#B#O##",
+    "E##BOWLER",
+    "R###T#D##",
+    "#GIFT####",
+    "####O####",
+    "##HAMLET#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CHERNOBYL",
+      "clue": "Catastrophic AI incident feared by researcher",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CANCER",
+      "clue": "Terminal illness faced by detained mother",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+        "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ESPN",
+      "clue": "Network turning attention to romance",
+      "topic": "sports",
+      "source": {
+        "title": "You went to a game with your partner. Now your relationship is a reality TV show",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BUJOLD",
+      "clue": "Actor known for Anne Boleyn and Coma",
+      "topic": "entertainment",
+      "source": {
+        "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "BOTTOM",
+      "clue": "League position at risk",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "BOWLER",
+      "clue": "Cricket term with a sharp edge",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "GIFT",
+      "clue": "Present for someone who enjoys travel",
+      "topic": "other",
+      "source": {
+        "title": "‘I need an under $30 gift for in-laws who love travel’ and more of your holiday shopping dilemmas, solved",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/we-answered-your-trickiest-holiday-shopping-dilemmas",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "HAMLET",
+      "clue": "Play performed in Central Park",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letter: Stacy Keach obituary",
+        "url": "https://www.theguardian.com/stage/2026/dec/18/letter-stacy-keach-obituary",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BOWLED"
+        },
+        {
+          "word": "1D",
+          "guess": "CANCER"
+        },
+        {
+          "word": "5A",
+          "guess": "BOWLED"
+        },
+        {
+          "word": "3D",
+          "guess": "GENEVIEVE"
+        },
+        {
+          "word": "6A",
+          "guess": "TRAVEL"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BUJOLD"
+        },
+        {
+          "word": "1D",
+          "guess": "CANCER"
+        },
+        {
+          "word": "5A",
+          "guess": "SLICER"
+        },
+        {
+          "word": "6A",
+          "guess": "GUIDE"
+        },
+        {
+          "word": "2D",
+          "guess": "TUNE"
+        },
+        {
+          "word": "4D",
+          "guess": "RELEG"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AICHERNOBYL"
+        },
+        {
+          "word": "1D",
+          "guess": "CANCER"
+        },
+        {
+          "word": "1A",
+          "guess": "AICHERNOBYL"
+        },
+        {
+          "word": "3D",
+          "guess": "GENEVIEVE"
+        },
+        {
+          "word": "6A",
+          "guess": "TRAVEL"
+        },
+        {
+          "word": "2D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "4D",
+          "guess": "RELEGATED"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    }
+  ]
+}

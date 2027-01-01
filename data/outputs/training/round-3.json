@@ -1,0 +1,224 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-20",
+  "grid": [
+    "CHRISTMAS",
+    "U#####A##",
+    "M#B###G#G",
+    "A#E###U#R",
+    "N#N#PRIDE",
+    "I#N###R#A",
+    "#REMOTE#V",
+    "##T#####E",
+    "###TORIES"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CHRISTMAS",
+      "clue": "Seasonal hit for Kylie Minogue",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+        "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CUMANI",
+      "clue": "Racehorse trainer with over 2,000 wins",
+      "topic": "sports",
+      "source": {
+        "title": "Luca Cumani obituary",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/luca-cumani-obituary",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MAGUIRE",
+      "clue": "Player dominating in upside-down match",
+      "topic": "sports",
+      "source": {
+        "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic",
+        "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BENNET",
+      "clue": "Sister in Jane Austen-inspired series",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Other Bennet Sister: Becoming Mrs Hayward review – forget Pride and Prejudice … this is belting TV",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/the-other-bennet-sister-becoming-mrs-hayward-review-forget-pride-and-prejudice-this-is-belting-tv",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "GREAVES",
+      "clue": "Darts player with electric comeback",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves produces electric comeback to steal Luke Littler’s thunder",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/beau-greaves-gabriel-clemens-luke-littler-pdc-world-championship-darts",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "PRIDE",
+      "clue": "Classic novel adapted for TV",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Fun’ to ‘abysmal’: viewers’ verdicts on the new Pride and Prejudice",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/fun-to-abysmal-viewers-verdicts-on-the-new-pride-and-prejudice",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "REMOTE",
+      "clue": "A capability of online devices in a cybersecurity crisis",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled",
+        "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "TORIES",
+      "clue": "A political party in the UK",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Andy Burnham’s 10-year plan offers vision and hope",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/andy-burnhams-10-year-plan-offers-vision-and-hope",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CUMANI"
+        },
+        {
+          "word": "5A",
+          "guess": "PRIDE"
+        },
+        {
+          "word": "1A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "3D",
+          "guess": "SISTER"
+        },
+        {
+          "word": "4D",
+          "guess": "BEAUGRE"
+        },
+        {
+          "word": "6A",
+          "guess": "VULNERABLE"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "XMAS"
+        },
+        {
+          "word": "3D",
+          "guess": "MARY"
+        },
+        {
+          "word": "1A",
+          "guess": "XMAS"
+        },
+        {
+          "word": "3D",
+          "guess": "MARY"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "6A",
+          "guess": "REMOTE"
+        },
+        {
+          "word": "1D",
+          "guess": "CUMANI"
+        },
+        {
+          "word": "2D",
+          "guess": "MAGUIRE"
+        },
+        {
+          "word": "3D",
+          "guess": "BENNET"
+        },
+        {
+          "word": "4D",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "5A",
+          "guess": "PRIDE"
+        },
+        {
+          "word": "7A",
+          "guess": "LABOUR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

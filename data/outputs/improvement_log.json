@@ -1,0 +1,135 @@
+{
+  "rounds": [
+    {
+      "round_number": 1,
+      "puzzle_id": "round-1",
+      "news_date": "2026-12-18",
+      "scores": {
+        "sports_fan": 1,
+        "entertainment_fan": 2,
+        "current_affairs_fan": 1
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": true
+      },
+      "target_band": "5-6",
+      "total_target_error": 11,
+      "diagnosis": "Home personas failed to solve their own topic clues due to vague clues and insufficient headline focus. Outsiders solved zero clues, indicating poor cross-topic accessibility. Current_affairs_fan missed CHERNOBYL (headline-based) and sports_fan missed BOWLER (headline-based), showing need for clearer headline-driven clues.",
+      "changes_made": [
+        "Increase headline_clue_ratio to 0.75 to prioritize headline-based clues for home topics",
+        "Set 'current_affairs' and 'sports' to 'deep_article' depth to ensure home fans solve their own clues",
+        "Add rule: 'Use headline-specific terminology in clues for home topics'",
+        "Raise min_intersections_target to 10 for better grid connectivity",
+        "Adjust preferred word lengths to 5-8 to accommodate longer headline-based answers"
+      ],
+      "strategy_before_version": 0,
+      "strategy_after_version": 1
+    },
+    {
+      "round_number": 2,
+      "puzzle_id": "round-2",
+      "news_date": "2026-12-19",
+      "scores": {
+        "sports_fan": 0,
+        "entertainment_fan": 1,
+        "current_affairs_fan": 1
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "target_band": "5-6",
+      "total_target_error": 13,
+      "diagnosis": "Home personas failed to solve their own topic clues due to ambiguous clues and insufficient headline anchoring. Outsiders solved zero clues because cross-topic clues relied on obscure article excerpts, not verbatim headlines. Current_affairs and entertainment topics were over-locked to 'deep_article' depth, making them inaccessible even to home fans.",
+      "changes_made": [
+        "Increase headline_clue_ratio to 0.8 to prioritize headline-based clues for all topics",
+        "Set 'entertainment' and 'current_affairs' to 'headline' depth to ensure clues are solvable from headlines alone",
+        "Revise clue_style_rules to mandate verbatim headline phrases for cross-topic clues and eliminate abstract metaphors",
+        "Raise min_intersections_target to 12 to improve grid connectivity without increasing word length"
+      ],
+      "strategy_before_version": 1,
+      "strategy_after_version": 2
+    },
+    {
+      "round_number": 3,
+      "puzzle_id": "round-3",
+      "news_date": "2026-12-20",
+      "scores": {
+        "sports_fan": 3,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 7
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "target_band": "5-6",
+      "total_target_error": 8,
+      "diagnosis": "Home personas missed their own topic clues due to overly rigid headline-only constraints (e.g., entertainment_fan failed 3D BENNET, sports_fan missed 4D GREAVES). Current_affairs_fan solved 7/8 but missed 7A TORIES due to ambiguous clue. Outsiders solved zero clues, indicating need for mixed-depth clues and clearer non-home topic anchors.",
+      "changes_made": [
+        "Lower headline_clue_ratio to 0.7 to allow mixed-depth clues for outsider topics",
+        "Set 'entertainment' to 'mixed' depth to enable partial headline/article clue solving",
+        "Revise clue_style_rules to permit non-home topic clues to reference article excerpts when headlines are ambiguous",
+        "Reduce min_intersections_target to 10 to avoid over-constraining grid complexity"
+      ],
+      "strategy_before_version": 2,
+      "strategy_after_version": 3
+    },
+    {
+      "round_number": 4,
+      "puzzle_id": "round-4",
+      "news_date": "2026-12-21",
+      "scores": {
+        "sports_fan": 0,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 1
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": true
+      },
+      "target_band": "5-6",
+      "total_target_error": 11,
+      "diagnosis": "Home personas missed their own topics due to vague clues lacking headline anchors; outsiders failed entirely because clues relied on article excerpts without clear headline references. Current_affairs_fan struggled with ambiguous clues (ROW, TOXIC) despite topic depth being set to 'headline'.",
+      "changes_made": [
+        "Increase headline_clue_ratio to 0.8 to prioritize headline-based clues for all topics, improving outsider solvability",
+        "Set 'current_affairs' to 'mixed' depth to balance headline/article clues, preventing total failure for outsiders",
+        "Require home-topic clues to include verbatim headline phrases for unambiguous solving",
+        "Prohibit generic terms in cross-topic clues; mandate specific article excerpt references for outsiders"
+      ],
+      "strategy_before_version": 3,
+      "strategy_after_version": 4
+    },
+    {
+      "round_number": 5,
+      "puzzle_id": "round-5",
+      "news_date": "2026-12-22",
+      "scores": {
+        "sports_fan": 2,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "target_band": "5-6",
+      "total_target_error": 4,
+      "diagnosis": "Sports_fan and current_affairs_fan struggled due to home-topic clues lacking clear headline anchors (e.g., 7A XAVIER, 5D ARTIST), while entertainment_fan succeeded with precise headline-based clues. Mixed-depth clues for sports and current_affairs caused inconsistent solving, and some clues used generic terms (e.g., 'artist' instead of named entities).",
+      "changes_made": [
+        "Lower headline_clue_ratio to 0.75 to allow mixed-depth clues for sports and current_affairs, balancing home-topic accuracy with outsider solvability",
+        "Set 'sports' to 'deep_article' depth to ensure home fans solve their own clues with verbatim article excerpts",
+        "Require all clues to explicitly reference named entities from headlines/articles, banning generic terms like 'artist' or 'professor'",
+        "Increase min_intersections_target to 12 to improve grid connectivity for cross-topic clues"
+      ],
+      "strategy_before_version": 4,
+      "strategy_after_version": 5
+    }
+  ]
+}

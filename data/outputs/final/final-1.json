@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#K#M###L#",
+    "GAZA###E#",
+    "#I#R###O#",
+    "#LEEDS#N#",
+    "#U#S#O#T#",
+    "#M#CURRY#",
+    "###A#K#N#",
+    "#####I#E#",
+    "SOPRANO##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "KAILUM",
+      "clue": "Australian writer accused of AI-generated literary works",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MARESCA",
+      "clue": "City coach laments defensive struggles",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "LEONTYNE",
+      "clue": "Soprano who broke racial barriers",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "GAZA",
+      "clue": "Region with high casualties from airstrikes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "LEEDS",
+      "clue": "Team ending Hull's unbeaten home run",
+      "topic": "sports",
+      "source": {
+        "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+        "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "SORKIN",
+      "clue": "Writer of a drama about news",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "CURRY",
+      "clue": "Warriors star seeking title with Davis",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SOPRANO",
+      "clue": "Type of opera singer",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "3D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "1D",
+          "guess": "AIWRITER"
+        },
+        {
+          "word": "3D",
+          "guess": "LEONTYNE"
+        },
+        {
+          "word": "5A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "7A",
+          "guess": "ANTHONY"
+        },
+        {
+          "word": "2D",
+          "guess": "POCHE"
+        },
+        {
+          "word": "8A",
+          "guess": "SOLOIST"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "LEONTYNE"
+        },
+        {
+          "word": "8A",
+          "guess": "SOPRANO"
+        },
+        {
+          "word": "1D",
+          "guess": "AUTHOR"
+        },
+        {
+          "word": "6D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "5A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KAILUM"
+        },
+        {
+          "word": "3D",
+          "guess": "LEONTYNE"
+        },
+        {
+          "word": "5A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "7A",
+          "guess": "CURRY"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "6D",
+          "guess": "GRAVES"
+        },
+        {
+          "word": "2D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

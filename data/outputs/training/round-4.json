@@ -1,0 +1,220 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-21",
+  "grid": [
+    "###W#####",
+    "MOVE###F#",
+    "###L##ROW",
+    "#T#L#L#U#",
+    "#O#SHERRY",
+    "#X###G###",
+    "#I###A###",
+    "#COUNCIL#",
+    "#####Y###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "WELLS",
+      "clue": "Scholar and Shakespearean expert",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters: Sir Stanley Wells obituary",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/letters-sir-stanley-wells-obituary",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MOVE",
+      "clue": "Potential transfer in January",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+        "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "FOUR",
+      "clue": "Group name of Frankie Valli",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frankie Valli obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-obituary",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "answer": "ROW",
+      "clue": "Dispute between two parties",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "TOXIC",
+      "clue": "Harmful substance",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "LEGACY",
+      "clue": "Martínez's potential impact",
+      "topic": "sports",
+      "source": {
+        "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy",
+        "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "SHERRY",
+      "clue": "Frankie Valli's iconic 1962 hit",
+      "topic": "entertainment",
+      "source": {
+        "title": "Under our skin: Frankie Valli’s 10 greatest recordings",
+        "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "COUNCIL",
+      "clue": "Fifa's governing body",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
+        "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "WATK"
+        },
+        {
+          "word": "3D",
+          "guess": "VALLI"
+        },
+        {
+          "word": "2A",
+          "guess": "WATKINS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FOUR"
+        },
+        {
+          "word": "7A",
+          "guess": "SHERRY"
+        },
+        {
+          "word": "1D",
+          "guess": "WELLS"
+        },
+        {
+          "word": "8A",
+          "guess": "FIFA"
+        },
+        {
+          "word": "5D",
+          "guess": "TOXIN"
+        },
+        {
+          "word": "6D",
+          "guess": "WRITE"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FOUR"
+        },
+        {
+          "word": "7A",
+          "guess": "BIGGIR"
+        },
+        {
+          "word": "7A",
+          "guess": "CANTDO"
+        },
+        {
+          "word": "8A",
+          "guess": "FIFACOUNCIL"
+        },
+        {
+          "word": "5D",
+          "guess": "TOXIN"
+        },
+        {
+          "word": "4A",
+          "guess": "CONFLICT"
+        },
+        {
+          "word": "2A",
+          "guess": "PLAYER"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    }
+  ]
+}

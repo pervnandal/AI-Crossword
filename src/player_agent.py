@@ -4,7 +4,7 @@ from typing import Dict, List, Set
 
 from pydantic import BaseModel, Field
 
-from config import GRID_SIZE, GROQ_PLAYER_MODEL, PERSONA_CONFIG
+from config import API_CALL_PAUSE_SEC, GRID_SIZE, PERSONA_CONFIG, PLAYER_MODEL
 from src.llm_client import call_structured_llm
 from src.models import (
     AttemptEntry,
@@ -16,22 +16,30 @@ from src.models import (
     TopicType,
 )
 
-# Matches/slightly exceeds the Creator's body slice while staying compact for Groq TPM limits
-PLAYER_MAX_BODY_CHARS = 900
-MAX_MOVES_PER_TURN = 3
-MAX_TURNS_PER_PERSONA = 6
+# Matches the exact article slice the Creator mines from
+MAX_ARTICLES_PER_TOPIC_PLAYER = 6
+PLAYER_MAX_BODY_CHARS = 700
+PASS_1_MAX_MOVES = 3
 
 
 class SingleMove(BaseModel):
     word: str = Field(description="Clue ID, e.g. '1D' or '5A'")
+    evidence: str = Field(
+        description="Brief 3-8 word quote from the news above that justifies this guess, or 'none' if passing."
+    )
+    confidence: int = Field(
+        ge=1,
+        le=5,
+        description="Confidence from 1 (guessing/passing) to 5 (certain match from your reading).",
+    )
     guess: str = Field(
-        description="UPPERCASE A-Z single-word guess matching exact length, or '' if unsure/passing."
+        description="UPPERCASE A-Z single-word guess matching the EXACT letter count, or '' to pass."
     )
 
 
 class TurnMoveList(BaseModel):
     moves: List[SingleMove] = Field(
-        description="Up to 3 moves ordered from most confident to least confident."
+        description="Moves ordered from most confident to least confident."
     )
 
 
@@ -46,18 +54,21 @@ def _build_compact_persona_news(
     full_articles: List[str] = []
     headlines_only: List[str] = []
 
-    for idx, art in enumerate(news_bundle.articles, start=1):
-        if art.topic == favorite_topic:
-            full_articles.append(
-                f"[{idx}] {art.title}\n{art.body_text[:PLAYER_MAX_BODY_CHARS]}\n"
-            )
-        else:
-            headlines_only.append(f"[{idx}] ({art.topic}) {art.title}")
+    idx = 0
+    for topic in ("sports", "entertainment", "current_affairs", "other"):
+        for art in news_bundle.by_topic(topic)[:MAX_ARTICLES_PER_TOPIC_PLAYER]:
+            idx += 1
+            if art.topic == favorite_topic:
+                full_articles.append(
+                    f"[{idx}] {art.title}\n{art.body_text[:PLAYER_MAX_BODY_CHARS]}\n"
+                )
+            else:
+                headlines_only.append(f"[{idx}] ({art.topic}) {art.title}")
 
     return (
         "=== FULL ARTICLES YOU READ TODAY (YOUR FAVORITE TOPIC) ===\n"
         + ("\n".join(full_articles) if full_articles else "None")
-        + "\n\n=== HEADLINES YOU SKIMMED TODAY (OTHER TOPICS — YOU DID NOT READ THESE ARTICLES) ===\n"
+        + "\n\n=== HEADLINES YOU SKIMMED TODAY (OTHER TOPICS — HEADLINES ONLY) ===\n"
         + ("\n".join(headlines_only) if headlines_only else "None")
     )
 
@@ -95,7 +106,10 @@ def play_as_persona(
     persona: PersonaType,
 ) -> PersonaPlay:
     """
-    Simulates a single frozen persona solving `puzzle` without seeing the answers.
+    Simulates a single frozen persona solving `puzzle` in a 2-pass crossword flow:
+      - Pass 1: Attempt 2 to 3 most-confident clues to establish crossing letters.
+      - Pass 2: Use revealed crossing letters to solve remaining clues (or pass "").
+    Strictly enforces give-up miss streaks in Python; never exposes the answer key.
     """
     cfg = PERSONA_CONFIG[persona]
     favorite_topic: TopicType = cfg["favorite_topic"]
@@ -108,46 +122,36 @@ def play_as_persona(
 
     attempts: List[AttemptEntry] = []
     solved: Set[str] = set()
-    # Maps word_id -> board pattern at the moment it was last attempted
-    last_pattern_tried: Dict[str, str] = {}
+    tried: Set[str] = set()
     streak = 0
     gave_up = False
 
+    # Putting static rules + news in system_prompt improves prefix caching across Pass 1 & 2
     system_prompt = (
         f"You are playing a daily news crossword as persona `{persona}`.\n"
         f"Profile: {persona_desc}\n\n"
         "STRICT REALISM RULES:\n"
         "1. Rely ONLY on the news provided below (full articles for your favorite topic, "
         "headlines only for other topics) plus normal everyday vocabulary.\n"
-        "2. Do NOT hallucinate obscure details from non-favorite topics that are absent from the headlines.\n"
-        "3. Start with clues you feel most confident about (usually your favorite topic) so solved letters "
-        "help you unlock crossing clues on later turns.\n"
-        "4. Every non-empty guess MUST match the exact letter count and ALL already-revealed letters in its pattern.\n"
-        '5. If you genuinely cannot deduce an answer from your reading and revealed letters, return "" (empty string) to pass.'
+        "2. Do NOT hallucinate obscure details from non-favorite topics absent from the headlines.\n"
+        "3. Every non-empty guess MUST match the exact letter count and ALL revealed letters in its pattern.\n"
+        '4. If you genuinely cannot deduce an answer from your reading and revealed letters, return "" to pass.\n\n'
+        f"{news_context}"
     )
 
-    for turn in range(1, MAX_TURNS_PER_PERSONA + 1):
+    for pass_num in (1, 2):
         if gave_up or len(solved) == len(puzzle.words):
             break
 
-        # A word is eligible if unsolved AND (never tried yet OR gained new crossing letters)
-        eligible_words: List[PuzzleWord] = []
-        for w in puzzle.words:
-            if w.id in solved:
-                continue
-            pat = board.pattern_for(w.id)
-            if w.id not in last_pattern_tried or last_pattern_tried[w.id] != pat:
-                eligible_words.append(w)
-
-        if not eligible_words:
+        unsolved_words = [w for w in puzzle.words if w.id not in solved]
+        if not unsolved_words:
             break
 
         clue_lines = []
-        for w in eligible_words:
+        for w in unsolved_words:
             pat = board.pattern_for(w.id)
-            spaced_pat = " ".join(pat)
             clue_lines.append(
-                f"- {w.id} ({len(w.answer)} letters) | Pattern: {spaced_pat} | Clue: {w.clue}"
+                f"- {w.id} ({len(w.answer)} letters) | Pattern: {' '.join(pat)} | Clue: {w.clue}"
             )
 
         solved_summary = (
@@ -156,46 +160,71 @@ def play_as_persona(
             else "None yet"
         )
 
-        user_prompt = f"""{news_context}
+        if pass_num == 1:
+            move_limit = min(PASS_1_MAX_MOVES, len(unsolved_words))
+            min_moves = min(2, move_limit)
+            pass_instruction = (
+                f"PASS 1: Pick ONLY {min_moves} to {move_limit} clues you are genuinely confident about "
+                "(prioritize your favorite topic and crystal-clear headline matches). "
+                "Do NOT risk wild guesses on unfamiliar topics yet—solving these will reveal crossing letters for Pass 2. "
+                "Double-check that every guess has the EXACT letter count shown."
+            )
+        else:
+            move_limit = len(unsolved_words)
+            pass_instruction = (
+                f"PASS 2 (Final Pass): Using the newly revealed crossing letters above, "
+                f"attempt ALL {move_limit} remaining clues, ordered from most confident to least confident. "
+                'Return "" for any clue you genuinely cannot solve.'
+            )
 
-=== CURRENT CROSSWORD STATE (Turn {turn}) ===
+        user_prompt = f"""=== CROSSWORD STATE (Pass {pass_num}/2) ===
 Already solved: {solved_summary}
 Consecutive misses so far: {streak} (you give up if you hit {miss_limit} misses in a row!)
 
-UNSOLVED CLUES AVAILABLE TO ATTEMPT:
+UNSOLVED CLUES:
 {chr(10).join(clue_lines)}
 
-INSTRUCTIONS:
-Pick between 1 and {min(MAX_MOVES_PER_TURN, len(eligible_words))} clues from the list above to attempt right now, ordered from MOST confident to LEAST confident.
-- Prefer attempting your most confident clues first (leave harder clues for the next turn to gain crossing letters).
-- If none of the remaining clues are solvable from your news reading and letter patterns, return `""` for them.
-- Each `word` must be an exact clue ID from the list above (e.g. "1D").
+{pass_instruction}
 """
 
         turn_result = call_structured_llm(
-            model=GROQ_PLAYER_MODEL,
+            model=PLAYER_MODEL,
             system_prompt=system_prompt,
             user_prompt=user_prompt,
             response_model=TurnMoveList,
             temperature=0.0,
         )
 
-        eligible_ids = {w.id for w in eligible_words}
-        valid_moves_executed = 0
+        unsolved_ids = {w.id for w in unsolved_words}
+        seen_in_pass: Set[str] = set()
 
-        for move in turn_result.moves[:MAX_MOVES_PER_TURN]:
+        # Sort moves highest-confidence first so personas always play surest clues before risky ones
+        ordered_moves = sorted(
+            turn_result.moves,
+            key=lambda m: (bool(_clean_guess(m.guess)), m.confidence),
+            reverse=True,
+        )
+
+        # In Pass 1, avoid burning streaks on low-confidence guesses before crossing letters appear
+        if pass_num == 1:
+            confident = [
+                m for m in ordered_moves if _clean_guess(m.guess) and m.confidence >= 3
+            ]
+            selected_moves = confident[:move_limit] if confident else ordered_moves[:1]
+        else:
+            selected_moves = ordered_moves[:move_limit]
+
+        for move in selected_moves:
             wid = move.word.strip().upper()
-            if wid not in eligible_ids or wid in solved:
+            if wid not in unsolved_ids or wid in solved or wid in seen_in_pass:
                 continue
 
-            current_pat = board.pattern_for(wid)
+            seen_in_pass.add(wid)
+            tried.add(wid)
             guess = _clean_guess(move.guess)
             true_answer = words_by_id[wid].answer
 
             attempts.append(AttemptEntry(word=wid, guess=guess))
-            last_pattern_tried[wid] = current_pat
-            valid_moves_executed += 1
-
             if guess == true_answer:
                 solved.add(wid)
                 board.reveal_word(wid)
@@ -206,20 +235,16 @@ Pick between 1 and {min(MAX_MOVES_PER_TURN, len(eligible_words))} clues from the
                     gave_up = True
                     break
 
-        # Safeguard: if the model returned no valid moves from eligible_ids, break out
-        if valid_moves_executed == 0:
-            break
+        if API_CALL_PAUSE_SEC:
+            time.sleep(API_CALL_PAUSE_SEC)
 
-        time.sleep(1.2)
-
-    # If the persona stopped early with never-attempted unsolved words left,
-    # record them as passes ("") one by one until done or miss_limit is reached.
+    # Record passes ("") for any remaining unattempted words until finished or miss_limit hit
     if not gave_up:
         for w in puzzle.words:
-            if w.id in solved or w.id in last_pattern_tried:
+            if w.id in solved or w.id in tried:
                 continue
             attempts.append(AttemptEntry(word=w.id, guess=""))
-            last_pattern_tried[w.id] = board.pattern_for(w.id)
+            tried.add(w.id)
             streak += 1
             if streak >= miss_limit:
                 gave_up = True
@@ -247,26 +272,7 @@ def play_all_personas(
             f"({len(play.attempts)} attempts, {status})"
         )
         plays.append(play)
-        time.sleep(1.5)
+        if API_CALL_PAUSE_SEC:
+            time.sleep(API_CALL_PAUSE_SEC)
 
     return puzzle.model_copy(update={"plays": plays})
-
-
-if __name__ == "__main__":
-    import sys
-    from config import TRAINING_OUTPUT_DIR
-    from src.creator_agent import create_puzzle, load_strategy
-    from src.news_fetcher import fetch_daily_news
-
-    test_date = sys.argv[1] if len(sys.argv) > 1 else "2026-12-30"
-    print(f"=== End-to-End Phase 2 + Phase 3 Test ({test_date}) ===")
-
-    news = fetch_daily_news(test_date)
-    strategy = load_strategy(round_num=0)
-    puzzle, _ = create_puzzle("test-1", news, strategy)
-    completed_puzzle = play_all_personas(puzzle, news)
-
-    out_path = TRAINING_OUTPUT_DIR / "test-1.json"
-    out_path.write_text(completed_puzzle.model_dump_json(indent=2), encoding="utf-8")
-    print(f"\nSaved complete puzzle to: {out_path}")
-    print(f"Now validate it with:\n  python check_puzzle.py {out_path}")

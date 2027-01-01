@@ -1,0 +1,260 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "####WIGAN",
+    "####I####",
+    "#AVENGERS",
+    "#T##L#M#T",
+    "STYLE#O#U",
+    "#A##S###P",
+    "#CLASH##I",
+    "#K######D"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "WIGAN",
+      "clue": "City known for its northern soul scene",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "WINLESS",
+      "clue": "Bournemouth's previous status",
+      "topic": "sports",
+      "source": {
+        "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
+        "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "AVENGERS",
+      "clue": "Franchise expected to boost UK box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "ATTACK",
+      "clue": "Major strike on Ukraine before ceasefire",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "EMO",
+      "clue": "Subculture that evolved from 80s DC punk",
+      "topic": "entertainment",
+      "source": {
+        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "STUPID",
+      "clue": "Term used to describe humans by AI chief",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "STYLE",
+      "clue": "Manchester United's approach",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+        "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "CLASH",
+      "clue": "Match between Anderson and Smith",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MANCHESTER"
+        },
+        {
+          "word": "2D",
+          "guess": "ATTACK"
+        },
+        {
+          "word": "1A",
+          "guess": "MANCHESTER"
+        },
+        {
+          "word": "2A",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "4D",
+          "guess": "STUPID"
+        },
+        {
+          "word": "6A",
+          "guess": "CLASH"
+        },
+        {
+          "word": "1D",
+          "guess": "WINLESS"
+        },
+        {
+          "word": "5A",
+          "guess": "STYLE"
+        },
+        {
+          "word": "3D",
+          "guess": "EMO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ATTACK"
+        },
+        {
+          "word": "1D",
+          "guess": "WINNER"
+        },
+        {
+          "word": "2A",
+          "guess": "AVENGER"
+        },
+        {
+          "word": "3D",
+          "guess": "EMO"
+        },
+        {
+          "word": "4D",
+          "guess": "STUPID"
+        },
+        {
+          "word": "5A",
+          "guess": "STYLE"
+        },
+        {
+          "word": "6A",
+          "guess": "CLASH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MANCHESTER"
+        },
+        {
+          "word": "2D",
+          "guess": "MISSILE"
+        },
+        {
+          "word": "1A",
+          "guess": "MANCHESTER"
+        },
+        {
+          "word": "2D",
+          "guess": "MISSILE"
+        },
+        {
+          "word": "4D",
+          "guess": "STUPID"
+        },
+        {
+          "word": "5A",
+          "guess": "JOYFUL"
+        },
+        {
+          "word": "6A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "1D",
+          "guess": "WINLESS"
+        },
+        {
+          "word": "3D",
+          "guess": "EMO"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-19",
+  "grid": [
+    "###WIZARD",
+    "###H#####",
+    "#ANIMAL##",
+    "###T##A##",
+    "BRIEFINGS",
+    "##R###O#T",
+    "#HOLLY##O",
+    "##N#####P",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "WIZARD",
+      "clue": "Term of endearment for a Nigerian comedian",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "WHITE",
+      "clue": "Color of a traditional holiday scene",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thank God for Reform’s very white Christmas",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ANIMAL",
+      "clue": "Farm-themed comedy special set for 2028",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lano and Woodley: ‘Jason Sudeikis thought that I was a complete idiot’",
+        "url": "https://www.theguardian.com/stage/2026/dec/20/lano-and-woodley-jason-sudeikis-thought-that-i-was-a-complete-idiot",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "LANO",
+      "clue": "Comedian known for his role in a comedy duo",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lano and Woodley: ‘Jason Sudeikis thought that I was a complete idiot’",
+        "url": "https://www.theguardian.com/stage/2026/dec/20/lano-and-woodley-jason-sudeikis-thought-that-i-was-a-complete-idiot",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BRIEFINGS",
+      "clue": "Unauthorised communications against a monarch must stop",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "IRON",
+      "clue": "Nickname for a former military leader",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+        "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "STOP",
+      "clue": "Command to cease unauthorised communications",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "HOLLY",
+      "clue": "Festive plant featured in a musical",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bonnets, bells and bah humbugs as Opera North sets Christmas Carol to music",
+        "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RED"
+        },
+        {
+          "word": "5D",
+          "guess": "GEN"
+        },
+        {
+          "word": "1D",
+          "guess": "RED"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "WIZARD"
+        },
+        {
+          "word": "3D",
+          "guess": "WOODLEY"
+        },
+        {
+          "word": "1D",
+          "guess": "RED"
+        },
+        {
+          "word": "2A",
+          "guess": "ANIMALFARM"
+        },
+        {
+          "word": "4A",
+          "guess": "STOP"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "STOPNOW"
+        },
+        {
+          "word": "1D",
+          "guess": "RED"
+        },
+        {
+          "word": "4A",
+          "guess": "STOPNOW"
+        },
+        {
+          "word": "1D",
+          "guess": "RED"
+        },
+        {
+          "word": "6D",
+          "guess": "CEASE"
+        },
+        {
+          "word": "5D",
+          "guess": "IRON"
+        },
+        {
+          "word": "3D",
+          "guess": "BOBBY"
+        },
+        {
+          "word": "7A",
+          "guess": "PINE"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 1
+    }
+  ]
+}
